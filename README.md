@@ -26,7 +26,6 @@ The guide is a Game Boy Color-only ROM, not a monochrome Game Boy or native GBA 
 
 <p align="center">
   <img src="screenshots/chapter.gif" alt="Animated chapter selection screen" width="245">
-  <img src="screenshots/pause.gif" alt="Animated pause menu" width="245">
 </p>
 <p align="center">
   <img src="screenshots/technician.gif" alt="Technician class license slide" width="245">
