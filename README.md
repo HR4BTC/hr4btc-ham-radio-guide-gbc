@@ -30,8 +30,6 @@ The guide is a Game Boy Color-only ROM, not a monochrome Game Boy or native GBA 
 </p>
 <p align="center">
   <img src="screenshots/technician.gif" alt="Technician class license slide" width="245">
-  <img src="screenshots/general.gif" alt="General class license slide" width="245">
-  <img src="screenshots/amateur_extra.gif" alt="Amateur Extra class license slide" width="245">
 </p>
 
 *Animated previews of the ROM artwork, enlarged from 160 × 144 pixels.*
