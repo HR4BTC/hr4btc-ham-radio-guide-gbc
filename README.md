@@ -17,10 +17,17 @@ The complete presentation runs directly from the cartridge ROM, including the na
 **[Download the v1-0 Game Boy Color ROM](HR4BTC_US_Ham_Radio_License_Guide_v1-0.gbc)** — 4 MiB.
 
 - **Game Boy Color:** Load the ROM using a compatible flash cartridge that supports CGB-only MBC5 games and 4 MiB ROMs.
+- **ModRetro Chromatic:** Enjoy the guide on the Chromatic using a compatible Game Boy Color flash cartridge.
 - **Game Boy Advance:** Use a compatible Game Boy Color cartridge or GBC flash cartridge in the GBA's native GB/GBC mode.
 - **Emulators:** Open the `.gbc` file in a Game Boy Color-capable emulator with sound enabled and playback at normal speed.
 
-The guide is a Game Boy Color-only ROM, not a monochrome Game Boy or native GBA program. The original hardware's wave-channel audio is low fidelity. Robotic or distorted narration has been reported when using Goomba Color on a GBA flash cartridge; if that happens, try a different CGB emulator or native GBC playback.
+The guide is made for original Game Boy Color hardware and the ModRetro Chromatic. It is a Game Boy Color-only ROM, not a monochrome Game Boy or native GBA program. The original hardware's wave-channel audio delivers a classic low-fidelity listening experience.
+
+### Sideband-style voice feature on select emulators
+
+Certain emulators unlock a special sideband-style voice experience, giving the narration the distinctive sound of an amateur radio operator heard over a single-sideband (SSB) radio transmission. It's a fitting audio experience for a guide about getting on the air!
+
+This alternate voice character has been reported when using Goomba Color on a GBA flash cartridge. The sound of the narration varies depending on how the emulator or hardware reproduces the ROM's audio. No additional audio files or separate downloads are required.
 
 ## Screenshots
 
@@ -105,7 +112,7 @@ See [LICENSE.md](LICENSE.md) for full terms.
 
 ## Feedback
 
-If you run into a problem, please open a GitHub issue with the console or emulator, flash cartridge (if applicable), and a description of what happened.
+We welcome feedback about your experience with the guide, including which consoles, emulators and flash cartridges bring the narration to life. If you've discovered the sideband-style voice feature on your setup, we'd love to hear about it! Share your findings on GitHub, including the console or emulator, flash cartridge (if applicable), and a description of your experience.
 
 This guide is introductory educational material, not an official FCC exam course. Confirm current licensing requirements, exam procedures and question pools with the appropriate official sources before sitting an exam or transmitting.
 
